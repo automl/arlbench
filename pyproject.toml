@@ -23,7 +23,7 @@ dependencies = [
   "chex==0.1.86",
   "xminigrid==0.8.0",
   "gymnasium==1.2.0",
-  "hydra-core==1.3.2",
+  "hydra-core==1.3.8",
   "hydra-submitit-launcher",
   "hydra_colorlog",
 ]
